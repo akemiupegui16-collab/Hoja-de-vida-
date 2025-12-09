@@ -1,0 +1,83 @@
+body{
+background-color: rgb(255, 255, 255);
+margin: auto;
+}
+
+#contenedor {
+  width: 90%;
+  margin: 20px auto;
+}
+
+.col {
+  float: left;
+  width: 33%; 
+  padding: 5px;
+
+}
+
+.col1 {
+  float: left;
+
+  width: 30%;
+  padding: 5px; 
+}
+
+.box {
+  margin-top: auto;
+  margin-bottom: 10px;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  text-align: center;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+}
+
+#caja1 { 
+ height: 50px; 
+    background-color: lightblue; 
+}
+
+#caja2 { 
+    height: 120px; 
+    background-color: lightcoral;
+}
+
+#caja3 { 
+    height: 70px; 
+    background-color: lightgreen; 
+}
+
+#caja4 { 
+    height: 300px; 
+    background-color: lightpink; 
+}
+
+#caja5 { 
+    height: 300px; 
+    background-color: lightslategray 
+}
+
+#caja6 { 
+    height: 100px; 
+    background-color: lightskyblue; 
+
+}
+#caja7 { 
+    height: 150px; 
+    background-color: lightsteelblue; 
+}
+
+#caja8 { 
+    height: 255px; 
+    background-color: aqua;
+}
+
+#caja9 { 
+    height: 90px; 
+    background-color: lightgrey; 
+
+}
+
+#caja10 { 
+    height: 205px; 
+    background-color: plum;
+}
